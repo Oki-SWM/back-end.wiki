@@ -8,8 +8,8 @@ Welcome to the back-end wiki!
 * [/signin - 로그인](https://github.com/Oki-SWM/back-end/wiki/로그인/) ✔️
 
 **게시물**
-* [(get) /board - 게시판 목록](https://github.com/Oki-SWM/back-end/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%AA%A9%EB%A1%9D) ✔️
-* [(post) /board - 게시판 생성](https://github.com/Oki-SWM/back-end/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%83%9D%EC%84%B1) ✔️
+* [(get) /board - 게시판 목록](https://github.com/Oki-SWM/back-end/wiki/게시판목록) ✔️
+* [(post) /board - 게시판 생성](https://github.com/Oki-SWM/back-end/wiki/게시판생성) ✔️
 * [(delete) /board - 게시판 삭제](https://github.com/Oki-SWM/back-end/wiki/게시판삭제/) ✔️
 
 **좋아요**
